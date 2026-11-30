@@ -5,22 +5,22 @@ import { Bars3Icon, XMarkIcon } from "@heroicons/react/24/outline";
 
 const NAV_ITEMS = [
   { label: "Inicio", href: "#home" },
+  { label: "Servicios", href: "#services" },
+  { label: "Visión", href: "#purpose" },
   { label: "OTP-X", href: "#otp" },
-  { label: "Experiencia", href: "#experience" },
-  { label: "Enfoque", href: "#approach" },
   { label: "Contacto", href: "#contact" },
 ];
 
 const SOCIAL_LINKS = [
   {
     label: "GitHub",
-    href: "https://www.github.com/ahidroidev",
+    href: "https://www.github.com/Society-E-X-E",
     icon: "fa-github",
   },
   {
-    label: "Telegram",
-    href: "https://t.me/devcrackpy",
-    icon: "fa-telegram",
+    label: "Linkedin",
+    href: "https://www.linkedin.com/in/ahidroidev",
+    icon: "fa-linkedin",
   },
   {
     label: "Facebook",
@@ -62,7 +62,11 @@ export function Navbar() {
       }`}
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 sm:px-10 lg:px-12">
-        <a href="#home" className="flex shrink-0 items-center" aria-label="Society . E X E, inicio">
+        <a
+          href="#home"
+          className="flex shrink-0 items-center"
+          aria-label="Society . E X E, inicio"
+        >
           <img
             src="/wordmark/logo-wordmark-for-dark-backgrounds.svg"
             alt="Society . E X E"
@@ -72,9 +76,7 @@ export function Navbar() {
           />
         </a>
         <nav aria-label="Navegación principal">
-          <ul
-            className="ml-10 hidden items-center gap-7 text-[#F6F8FA] lg:flex"
-          >
+          <ul className="ml-10 hidden items-center gap-7 text-[#F6F8FA] lg:flex">
             {NAV_ITEMS.map(({ label, href }) => (
               <li key={href}>
                 <a
@@ -110,7 +112,9 @@ export function Navbar() {
         <button
           type="button"
           onClick={() => setOpen((current) => !current)}
-          aria-label={open ? "Cerrar menú de navegación" : "Abrir menú de navegación"}
+          aria-label={
+            open ? "Cerrar menú de navegación" : "Abrir menú de navegación"
+          }
           aria-expanded={open}
           aria-controls="mobile-navigation"
           className="ml-auto inline-flex items-center justify-center rounded-full p-2 text-[#F6F8FA] transition hover:bg-white/10 hover:text-[#22D3EE] lg:hidden"

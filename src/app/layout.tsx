@@ -11,13 +11,13 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "OTP-X | Society . E X E",
+  title: "Society . E X E | Secure by Design. Verifiable Trust.",
   description:
-    "Society . E X E investiga OTP-X, una propuesta de autenticación bancaria en etapa de definición.",
+    "Ciberseguridad, FinTech y arquitectura financiera. Secure by Design. Verifiable Trust.",
   openGraph: {
-    title: "OTP-X | Society . E X E",
+    title: "Society . E X E | Secure by Design. Verifiable Trust.",
     description:
-      "Investigación de una propuesta de autenticación bancaria. Proyecto en etapa de definición.",
+      "Servicios de ciberseguridad y tecnología financiera con seguridad por diseño y confianza verificable.",
     locale: "es_CO",
     type: "website",
   },
@@ -47,6 +47,7 @@ export default function RootLayout({
   return (
     <html lang="es">
       <head>
+        <meta name="theme-color" content="#090D13" />
         <link
           rel="stylesheet"
           href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css"

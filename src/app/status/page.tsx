@@ -260,6 +260,9 @@ export default function StatusPage() {
             © {new Date().getFullYear()} Society . E X E · Estado informativo de
             OTP-X
           </p>
+          <p className="text-xs font-medium tracking-wide text-[#22D3EE]">
+            Secure by Design. Verifiable Trust.
+          </p>
           <a
             href="/"
             className="text-sm font-medium text-[#acb6b7] transition hover:text-[#22D3EE]"

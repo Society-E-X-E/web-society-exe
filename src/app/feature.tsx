@@ -41,7 +41,7 @@ const CAPABILITIES = [
 export function Features() {
   return (
     <section
-      id="services"
+      id="capabilities"
       aria-labelledby="services-heading"
       className="bg-[#090D13] px-6 py-24 sm:px-10 lg:px-12 lg:py-32"
     >
@@ -54,7 +54,7 @@ export function Features() {
             id="services-heading"
             className="text-4xl font-semibold tracking-[-0.04em] text-white sm:text-5xl"
           >
-            Seguridad financiera, desde el protocolo hasta el dispositivo.
+            Experiencia técnica, desde el protocolo hasta el dispositivo.
           </h2>
           <p className="mt-5 text-base leading-8 text-[#9ca8aa]">
             Una trayectoria técnica que reúne ingeniería de software, pagos

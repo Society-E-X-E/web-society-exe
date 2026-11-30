@@ -1,13 +1,13 @@
 const SOCIAL_LINKS = [
   {
     label: "GitHub",
-    href: "https://github.com/ahidroidev",
+    href: "https://github.com/Society-E-X-E",
     icon: "fa-github",
   },
   {
-    label: "Telegram",
-    href: "https://t.me/society_exe",
-    icon: "fa-telegram",
+    label: "Linkedin",
+    href: "https://www.linkedin.com/in/ahidroidev",
+    icon: "fa-linkedin",
   },
   {
     label: "Facebook",
@@ -37,8 +37,7 @@ export function Footer() {
             href="https://wa.me/573223213752"
             className="inline-flex min-h-13 shrink-0 items-center justify-center gap-3 rounded-full bg-[#22D3EE] px-7 py-3 text-sm font-bold text-[#090D13] transition hover:bg-[#F6F8FA]"
           >
-            Contactar a Society . E X E
-            <span aria-hidden="true">↗</span>
+            Contactar a Society . E X E<span aria-hidden="true">↗</span>
           </a>
         </div>
       </section>
@@ -58,8 +57,10 @@ export function Footer() {
               />
             </a>
             <p className="mt-4 text-xs text-[#7e8b8e]">
-              © {new Date().getFullYear()} Society . E X E · Ingeniería y
-              seguridad financiera.
+              © {new Date().getFullYear()} Society . E X E ·
+            </p>
+            <p className="mt-2 text-xs font-medium tracking-wide text-[#22D3EE]">
+              Secure by Design. Verifiable Trust.
             </p>
           </div>
           <address className="flex flex-col gap-2 text-sm not-italic text-[#acb6b7] sm:items-end">
@@ -77,7 +78,6 @@ export function Footer() {
               <i className="fa-brands fa-whatsapp text-lg" aria-hidden="true" />
               WhatsApp Business
             </a>
-
           </address>
           <div className="flex flex-col gap-4 sm:items-end">
             <nav aria-label="Redes sociales">

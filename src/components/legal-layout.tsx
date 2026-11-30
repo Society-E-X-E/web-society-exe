@@ -81,6 +81,9 @@ export function LegalLayout({
           >
             Contacto
           </a>
+          <p className="font-medium tracking-wide text-[#22D3EE]">
+            Secure by Design. Verifiable Trust.
+          </p>
         </footer>
       </div>
     </main>

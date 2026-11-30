@@ -17,7 +17,7 @@ function Hero() {
         <div className="max-w-3xl">
           <p className="mb-6 inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.24em] text-[#22D3EE]">
             <span className="h-px w-8 bg-[#22D3EE]" />
-            Seguridad para el ecosistema financiero
+            Secure by Design. Verifiable Trust.
           </p>
           <h1 className="max-w-3xl text-5xl font-semibold leading-[1.06] tracking-[-0.055em] text-[#F6F8FA] sm:text-6xl lg:text-7xl">
             La confianza financiera empieza con una{" "}
@@ -31,10 +31,10 @@ function Hero() {
           </p>
           <div className="mt-10 flex flex-col gap-4 sm:flex-row">
             <a
-              href="#otp"
+              href="#purpose"
               className="inline-flex min-h-13 items-center justify-center gap-3 rounded-full bg-[#22D3EE] px-7 py-3 text-sm font-bold text-[#090D13] transition hover:bg-[#F6F8FA]"
             >
-              Conoce nuestra visión
+              Conoce nuestra visión y misión
               <span aria-hidden="true">↗</span>
             </a>
             <a
@@ -102,6 +102,8 @@ function Hero() {
                       src="/isotipo/logo-mark-transparent-light-ink.svg"
                       alt=""
                       aria-hidden="true"
+                      width="64"
+                      height="64"
                       className="h-14 w-14 sm:h-16 sm:w-16"
                     />
                   </div>
@@ -145,7 +147,7 @@ function Hero() {
             </div>
           </div>
           <p className="mt-4 text-center text-[10px] uppercase tracking-[0.18em] text-[#687578]">
-            Diseño seguro · Confianza verificable
+            Secure by Design. Verifiable Trust.
           </p>
         </div>
       </div>
