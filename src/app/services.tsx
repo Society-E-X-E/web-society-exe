@@ -1,74 +1,10 @@
+import services from "./services-data.json";
+
 type Service = {
   title: string;
   description: string;
   image: string;
 };
-
-const PRIMARY_SERVICES: Service[] = [
-  {
-    title: "Banking Security & Cryptographic Systems",
-    description:
-      "Diseño de componentes criptográficos, integración de protocolos de pago y gestión segura de claves bajo principios de Security by Design.",
-    image: "/catalog/banking-security-cryptographic-systems.png",
-  },
-  {
-    title: "FinTech & CyberSecurity Audit",
-    description:
-      "Evaluación técnica de plataformas FinTech y sistemas digitales para identificar vulnerabilidades y riesgos. Hallazgos priorizados, análisis de impacto y recomendaciones documentadas.",
-    image: "/catalog/fintech-cybersecurity-audit.png",
-  },
-  {
-    title: "FinTech Architecture & Technical Consulting",
-    description:
-      "Consultoría especializada en arquitectura de sistemas financieros, diseño de soluciones, integración tecnológica y estrategia de desarrollo.",
-    image: "/catalog/fintech-architecture-technical-consulting.png",
-  },
-  {
-    title: "Cybersecurity Assessment & Hardening",
-    description:
-      "Evaluación de superficies de ataque y configuraciones de seguridad, con medidas de hardening y fortalecimiento de controles.",
-    image: "/catalog/cybersecurity-assessment-hardening.png",
-  },
-  {
-    title: "Cloud Infrastructure & DevSecOps",
-    description:
-      "Diseño seguro de infraestructura cloud, automatización del desarrollo y fortalecimiento de pipelines CI/CD.",
-    image: "/catalog/cloud-infrastructure-devsecops.png",
-  },
-  {
-    title: "Secure API & Backend Engineering",
-    description:
-      "Desarrollo de APIs y servicios backend seguros y escalables, con autenticación, autorización e integración entre plataformas.",
-    image: "/catalog/secure-api-backend-engineering.png",
-  },
-];
-
-const FULL_STACK_SERVICES: Service[] = [
-  {
-    title: "UI/UX Design & Digital Product Engineering",
-    description:
-      "Diseño estratégico de interfaces y experiencias digitales. Sistemas visuales, prototipos, dashboards y flujos de interacción enfocados en claridad, usabilidad y consistencia.",
-    image: "/catalog/ui-ux-design-digital-product-engineering.png",
-  },
-  {
-    title: "Web Application Development",
-    description:
-      "Diseño y desarrollo de sitios web, plataformas corporativas y aplicaciones modernas, optimizadas para rendimiento, accesibilidad y crecimiento digital.",
-    image: "/catalog/web-application-development.png",
-  },
-  {
-    title: "Mobile App Development",
-    description:
-      "Desarrollo de aplicaciones Android y soluciones móviles multiplataforma, con arquitecturas modernas e integración de APIs.",
-    image: "/catalog/mobile-app-development.png",
-  },
-  {
-    title: "Custom Software Engineering",
-    description:
-      "Software a medida con arquitecturas modernas para automatizar operaciones y responder a necesidades específicas de negocio.",
-    image: "/catalog/custom-software-engineering.png",
-  },
-];
 
 function ServiceCard({ service }: { service: Service }) {
   const message = encodeURIComponent(
@@ -140,11 +76,11 @@ export function Services() {
               </h3>
             </div>
             <span className="hidden font-mono text-xs text-[#718083] sm:block">
-              01 — 06
+              01 — {String(services.primary.length).padStart(2, "0")}
             </span>
           </div>
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {PRIMARY_SERVICES.map((service) => (
+            {services.primary.map((service) => (
               <ServiceCard key={service.title} service={service} />
             ))}
           </div>
@@ -165,7 +101,7 @@ export function Services() {
             </p>
           </div>
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {FULL_STACK_SERVICES.map((service) => (
+            {services.fullStack.map((service) => (
               <ServiceCard key={service.title} service={service} />
             ))}
           </div>
